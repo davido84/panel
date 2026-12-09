@@ -16,26 +16,18 @@ const NOV=10;
 const DEC=11;
 
 const allPanelDates=[
-    new Date(2026, MAY, 2, panelClassStartTime),
-    new Date(2026, MAY, 16, panelClassStartTime),
-    new Date(2026, MAY, 30, panelClassStartTime),
-    new Date(2026, JUN, 13, panelClassStartTime),
-    new Date(2026, JUN, 27, panelClassStartTime),
-    new Date(2026, JUL, 11, panelClassStartTime),
-    new Date(2026, JUL, 25, panelClassStartTime),
-    new Date(2026, AUG, 8, panelClassStartTime),
-    new Date(2026, AUG, 22, panelClassStartTime),
-    new Date(2026, SEP, 5, panelClassStartTime),
-    new Date(2026, SEP, 19, panelClassStartTime),
-    new Date(2026, OCT, 3, panelClassStartTime),
-    new Date(2026, OCT, 17, panelClassStartTime),
-    new Date(2026, OCT, 31, panelClassStartTime),
-    new Date(2026, NOV, 14, panelClassStartTime),
-    new Date(2026, NOV, 28, panelClassStartTime),
     new Date(2026, DEC, 12, panelClassStartTime),
     new Date(2026, DEC, 26, panelClassStartTime),
     new Date(2027, JAN, 9, panelClassStartTime),
     new Date(2027, JAN, 23, panelClassStartTime),
+    new Date(2027, JAN, 9, panelClassStartTime),
+    new Date(2027, FEB, 6, panelClassStartTime),
+    new Date(2027, FEB, 20, panelClassStartTime),
+    new Date(2027, MAR, 6, panelClassStartTime),
+    new Date(2027, MAR, 20, panelClassStartTime),
+    new Date(2027, APR, 3, panelClassStartTime),
+    new Date(2027, APR, 17, panelClassStartTime),
+    new Date(2027, MAY, 1, panelClassStartTime),
 ];
 
 const asideText = `
