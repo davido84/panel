@@ -108,7 +108,7 @@ function initPage() {
 
 function onClickedHome() {
     initPage();
-    const numDates = 2;
+    const numDates = 5;
     const nextSixPanelDates = nextPanelDates(numDates);
 
     for (let ii=0; ii < numDates; ++ii)
