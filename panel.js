@@ -20,7 +20,6 @@ const allPanelDates=[
     new Date(2026, DEC, 26, panelClassStartTime),
     new Date(2027, JAN, 9, panelClassStartTime),
     new Date(2027, JAN, 23, panelClassStartTime),
-    new Date(2027, JAN, 9, panelClassStartTime),
     new Date(2027, FEB, 6, panelClassStartTime),
     new Date(2027, FEB, 20, panelClassStartTime),
     new Date(2027, MAR, 6, panelClassStartTime),
